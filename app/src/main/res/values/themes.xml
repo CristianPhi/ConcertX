@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FinalProjectLabMobileTechnologySolution" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/concert_promo</item>
+        <item name="colorSecondary">@color/concert_accent</item>
+        <item name="android:statusBarColor">@color/concert_background</item>
+        <item name="android:navigationBarColor">@color/concert_background</item>
+    </style>
+
+    <style name="Theme.FinalProjectLabMobileTechnologySolution" parent="Base.Theme.FinalProjectLabMobileTechnologySolution" />
+</resources>
