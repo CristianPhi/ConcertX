@@ -1,7 +1,9 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.ConcertX" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    <style name="Base.Theme.FinalProjectLabMobileTechnologySolution" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/concert_promo</item>
+        <item name="colorSecondary">@color/concert_accent</item>
+        <item name="android:statusBarColor">@color/concert_background</item>
+        <item name="android:navigationBarColor">@color/concert_background</item>
     </style>
 </resources>

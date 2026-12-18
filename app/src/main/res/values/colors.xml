@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="concert_background">#101018</color>
+    <color name="concert_surface">#1B1B26</color>
+    <color name="concert_navigation">#171720</color>
+    <color name="concert_stroke">#292936</color>
+    <color name="concert_white">#FFF9FC</color>
+    <color name="concert_muted">#A5A3B2</color>
+    <color name="concert_accent">#FF7CA8</color>
+    <color name="concert_promo">#7138A7</color>
+    <color name="concert_promo_muted">#E2CFF2</color>
 </resources>

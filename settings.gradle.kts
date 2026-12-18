@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ConcertX"
+rootProject.name = "Final Project Lab Mobile Technology Solution"
 include(":app")
